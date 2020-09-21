@@ -17,8 +17,6 @@ This is a fun side project to create a spacehulk style game in Go with randomise
     * Chainfist Marine
   * Enemy:
     * Genestealer
-    * Genestealer Cultist
-    * Genestealer Patriarch
 * Enemy obscured (blip) deployment
 * Enemy path-finding AI
 
