@@ -1,4 +1,7 @@
+![Banner](img/banner.png "Schpace Schmulk")
+
 # Welcome to the spacehulk wiki!
+
 
 # Overview
 
